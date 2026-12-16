@@ -8,6 +8,11 @@
   <meta name="description"
     content="Explore professional custom software platforms, mobile applications, admin dashboards, and business systems co-founded and built by ZEYO.">
 
+    <meta name="theme-color" content="#060913">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;600;700;800&family=JetBrains+Mono:wght@400&family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="Logo.png">
   <link rel="shortcut icon" type="image/png" href="Logo.png">
@@ -42,7 +47,7 @@
       </div>
 
       <div class="preloader-text-group">
-        <h2 class="preloader-title">ZEYO<span>.</span></h2>
+        <h2 class="preloader-title">ZEYO<span class="accent">.</span></h2>
         <p class="preloader-tagline">INNOVATE &bull; CREATE &bull; SYNC</p>
         <div class="preloader-status-bar">
           <div class="preloader-status-fill"></div>
@@ -94,18 +99,103 @@
   </header>
 
   <!-- Inner Page Banner -->
-  <section class="p-80"
-    style="padding-top: 140px; border-bottom: 1px solid var(--border-color); background: rgba(12, 16, 29, 0.2);">
-    <div class="container" style="text-align: center;">
-      <span class="section-badge">Case Studies</span>
-      <h1 style="font-size: 3rem; margin-bottom: 16px;">Featured Projects</h1>
-      <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">Explore digital solutions, web
-        applications, and custom software systems built by ZEYO to automate processes.</p>
+    <!-- Cinematic scroll scene: walk down the street, 10 digital boards (5 left + 5 right) -->
+  <section class="street" id="street" aria-label="Scroll to walk down a night street and see our projects on digital boards">
+    <div class="street-stage">
+      <div class="street-world">
+        <canvas class="street-canvas" width="1600" height="900"></canvas>
+        <div class="board-glow g-L"></div><div class="board-refl r-L"></div>
+        <div class="board-glow g-R"></div><div class="board-refl r-R"></div>
+        <div class="board b-L"><div class="bscreen" data-stop="0" data-glow="#ff4a1c" style="--a:#ff4a1c;--b:#ffb020"><div class="bs-top"><span class="bs-pill">Business Software</span><span class="bs-no">01</span></div><i class="fa-solid fa-utensils bs-icon"></i><h4>Restaurant Management System</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="2" data-glow="#ffb020" style="--a:#ffb020;--b:#ff4a1c"><div class="bs-top"><span class="bs-pill">E-Commerce</span><span class="bs-no">03</span></div><i class="fa-solid fa-building bs-icon"></i><h4>Real Estate Platform</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="4" data-glow="#ff4a1c" style="--a:#ff4a1c;--b:#ff8a3d"><div class="bs-top"><span class="bs-pill">Business Software</span><span class="bs-no">05</span></div><i class="fa-solid fa-boxes-stacked bs-icon"></i><h4>Inventory Management System</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="6" data-glow="#ff7a1c" style="--a:#ff7a1c;--b:#ffd24a"><div class="bs-top"><span class="bs-pill">Business Software</span><span class="bs-no">07</span></div><i class="fa-solid fa-list-check bs-icon"></i><h4>Task Management System</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="8" data-glow="#ff4a1c" style="--a:#ff4a1c;--b:#2f7bff"><div class="bs-top"><span class="bs-pill">Your Project</span><span class="bs-no">09</span></div><i class="fa-solid fa-lightbulb bs-icon"></i><h4>Your Project Could Be Next</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div></div>
+        <div class="board b-R"><div class="bscreen" data-stop="1" data-glow="#2f7bff" style="--a:#2f7bff;--b:#3de0ff"><div class="bs-top"><span class="bs-pill">Web Application</span><span class="bs-no">02</span></div><i class="fa-solid fa-hospital bs-icon"></i><h4>Hospital Management System</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="3" data-glow="#3de0ff" style="--a:#3de0ff;--b:#2f7bff"><div class="bs-top"><span class="bs-pill">E-Commerce</span><span class="bs-no">04</span></div><i class="fa-solid fa-bag-shopping bs-icon"></i><h4>E-Commerce Store</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="5" data-glow="#2f7bff" style="--a:#2f7bff;--b:#6aa6ff"><div class="bs-top"><span class="bs-pill">Business Software</span><span class="bs-no">06</span></div><i class="fa-solid fa-graduation-cap bs-icon"></i><h4>Student Management System</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="7" data-glow="#18b6ff" style="--a:#18b6ff;--b:#2f7bff"><div class="bs-top"><span class="bs-pill">Mobile App</span><span class="bs-no">08</span></div><i class="fa-solid fa-mobile-screen-button bs-icon"></i><h4>Mobile Business Application</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div><div class="bscreen" data-stop="9" data-glow="#ffb020" style="--a:#ffb020;--b:#2f7bff"><div class="bs-top"><span class="bs-pill">Let's Talk</span><span class="bs-no">10</span></div><i class="fa-solid fa-handshake bs-icon"></i><h4>Let's Build It Together</h4><div class="bs-foot"><span>ZEYO</span><i></i></div></div></div>
+      </div>
+      <div class="street-vignette"></div>
+      <div class="street-intro">
+        <span class="section-badge">Case Studies</span>
+        <h1 data-split>Featured Projects</h1>
+        <p>Explore digital solutions, web applications, and custom software systems built by ZEYO to automate processes.</p>
+        <div class="street-cue"><span>Scroll to walk the street</span><i></i></div>
+      </div>
+      <div class="street-hud">
+        <article class="hud-card pos-r" style="--hc:#ff4a1c" aria-label="Project 1 of 10">
+          <div class="hud-count"><b>01</b><span>/ 10</span><em>Left board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Business Software</span><span class="project-concept-tag">ZEYO Demo Project</span></div>
+          <h3>Restaurant Management System</h3>
+          <p>Designed to streamline tables order processing, POS billing queue, and automatic kitchen zeyo panels.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="restaurant-management">Case Study</button> <a href="https://harishkumar-234.github.io/Sync-Restaurant/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+        </article>
+<article class="hud-card pos-l" style="--hc:#2f7bff" aria-label="Project 2 of 10">
+          <div class="hud-count"><b>02</b><span>/ 10</span><em>Right board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Web Application</span><span class="project-concept-tag">ZEYO Demo Project</span></div>
+          <h3>Hospital Management System</h3>
+          <p>Created to simplify doctor schedule bookings, electronic medical record lists, and SMS patient alert reminders.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="clinic-appointment">Case Study</button> <a href="https://medicare-pro-bice.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+        </article>
+<article class="hud-card pos-r" style="--hc:#ffb020" aria-label="Project 3 of 10">
+          <div class="hud-count"><b>03</b><span>/ 10</span><em>Left board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">E-Commerce</span><span class="project-concept-tag">ZEYO Demo Project</span></div>
+          <h3>Real Estate Platform</h3>
+          <p>Built to provide robust listing directories, customized search query parameters, and interactive agent contact sheets.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="real-estate">Case Study</button> <a href="https://harishkumar-234.github.io/Sync-Real-Estate/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+        </article>
+<article class="hud-card pos-l" style="--hc:#3de0ff" aria-label="Project 4 of 10">
+          <div class="hud-count"><b>04</b><span>/ 10</span><em>Right board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">E-Commerce</span><span class="project-concept-tag">ZEYO Demo Project</span></div>
+          <h3>E-Commerce Store</h3>
+          <p>Designed to optimize clothing checkout flows, catalog category rendering, discount rules, and local payments.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="ecommerce">Case Study</button> <a href="https://harishkumar-234.github.io/Sync-Life-Style/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+        </article>
+<article class="hud-card pos-r" style="--hc:#ff4a1c" aria-label="Project 5 of 10">
+          <div class="hud-count"><b>05</b><span>/ 10</span><em>Left board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Business Software</span><span class="project-concept-tag">Concept Project</span></div>
+          <h3>Inventory Management System</h3>
+          <p>Designed to track barcode scanner updates, low material flags, warehouse stocks, and suppliers databases.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="inventory-management">Case Study</button> <a href="https://stock-flow-rho-six.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+        </article>
+<article class="hud-card pos-l" style="--hc:#2f7bff" aria-label="Project 6 of 10">
+          <div class="hud-count"><b>06</b><span>/ 10</span><em>Right board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Business Software</span><span class="project-concept-tag">ZEYO Demo Project</span></div>
+          <h3>Student Management System</h3>
+          <p>A comprehensive school database system handling student profiles, academic progress, grades logging, and receipting.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="student-management">Case Study</button> <a href="https://harishkumar-234.github.io/Sync-School-Management/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+        </article>
+<article class="hud-card pos-r" style="--hc:#ff7a1c" aria-label="Project 7 of 10">
+          <div class="hud-count"><b>07</b><span>/ 10</span><em>Left board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Business Software</span><span class="project-concept-tag">Concept Project</span></div>
+          <h3>Task Management System</h3>
+          <p>Track Your Daily Tasks with Ease. A simple and efficient tool to manage your daily tasks and stay organized.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="business-crm">Case Study</button> <a href="https://task-master-six-rosy.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary"><i class="fa-solid fa-arrow-up-right-from-square"></i> Demo</a></div>
+        </article>
+<article class="hud-card pos-l" style="--hc:#18b6ff" aria-label="Project 8 of 10">
+          <div class="hud-count"><b>08</b><span>/ 10</span><em>Right board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Mobile App</span><span class="project-concept-tag">Concept Project</span></div>
+          <h3>Mobile Business Application</h3>
+          <p>An Android app optimized for catalog views, user account history logs, and background push announcements.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-case-study" data-study="mobile-app">Case Study</button> <button class="btn btn-secondary trigger-quote-modal"><i class="fa-solid fa-envelope"></i> Inquire</button></div>
+        </article>
+<article class="hud-card pos-r" style="--hc:#ff4a1c" aria-label="Project 9 of 10">
+          <div class="hud-count"><b>09</b><span>/ 10</span><em>Left board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Your Project</span><span class="project-concept-tag">Could Be Next</span></div>
+          <h3>Your Project Could Be Next</h3>
+          <p>Tell us how your team works today and we will shape a web app, website or mobile app around it.</p>
+          <div class="project-actions"><button class="btn btn-primary trigger-quote-modal">Start Your Project</button></div>
+        </article>
+<article class="hud-card pos-l" style="--hc:#ffb020" aria-label="Project 10 of 10">
+          <div class="hud-count"><b>10</b><span>/ 10</span><em>Right board</em></div>
+          <div class="project-tag-wrap"><span class="project-label">Let's Talk</span><span class="project-concept-tag">ZEYO Tech Solutions</span></div>
+          <h3>Let's Build It Together</h3>
+          <p>Message us on WhatsApp or send your requirement. We reply with a clear approach and a transparent quote.</p>
+          <div class="project-actions"><a href="https://wa.me/919952242624?text=Hello%20SYNC,%20I%20would%20like%20to%20discuss%20a%20project." class="btn btn-primary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a> <a href="contact.html" class="btn btn-secondary">Contact</a></div>
+        </article>
+      </div>
+      <ol class="street-nav" aria-label="Project stops"><li><button type="button" aria-label="Go to stop 1: Restaurant Management System" title="01 · Restaurant Management System"></button></li><li><button type="button" aria-label="Go to stop 2: Hospital Management System" title="02 · Hospital Management System"></button></li><li><button type="button" aria-label="Go to stop 3: Real Estate Platform" title="03 · Real Estate Platform"></button></li><li><button type="button" aria-label="Go to stop 4: E-Commerce Store" title="04 · E-Commerce Store"></button></li><li><button type="button" aria-label="Go to stop 5: Inventory Management System" title="05 · Inventory Management System"></button></li><li><button type="button" aria-label="Go to stop 6: Student Management System" title="06 · Student Management System"></button></li><li><button type="button" aria-label="Go to stop 7: Task Management System" title="07 · Task Management System"></button></li><li><button type="button" aria-label="Go to stop 8: Mobile Business Application" title="08 · Mobile Business Application"></button></li><li><button type="button" aria-label="Go to stop 9: Your Project Could Be Next" title="09 · Your Project Could Be Next"></button></li><li><button type="button" aria-label="Go to stop 10: Let&#x27;s Build It Together" title="10 · Let&#x27;s Build It Together"></button></li></ol>
+      <a href="#all-projects" class="street-skip">Skip to all projects ↓</a>
+      <div class="street-loading"><i></i><span>Loading the street… 0%</span></div>
     </div>
   </section>
 
-  <!-- Projects Section with Filter -->
-  <section class="p-80">
+<!-- Projects Section with Filter -->
+  <section class="p-80" id="all-projects">
     <div class="container">
 
       <!-- Category Filter Buttons -->
@@ -122,8 +212,9 @@
       <div class="projects-grid">
 
         <!-- Project 1: Restaurant Management System -->
-        <div class="project-card-wrapper" data-category="business" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="business" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-business" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-utensils"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">Business Software</span>
@@ -143,8 +234,9 @@
         </div>
 
         <!-- Project 2: Clinic Appointment System -->
-        <div class="project-card-wrapper" data-category="webapp" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="webapp" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-webapp" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-hospital"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">Web Application</span>
@@ -163,8 +255,9 @@
         </div>
 
         <!-- Project 3: Real Estate Platform -->
-        <div class="project-card-wrapper" data-category="ecommerce" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="ecommerce" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-ecommerce" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-building"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">E-Commerce</span>
@@ -183,8 +276,9 @@
         </div>
 
         <!-- Project 4: E-Commerce Store -->
-        <div class="project-card-wrapper" data-category="ecommerce" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="ecommerce" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-ecommerce" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-bag-shopping"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">E-Commerce</span>
@@ -203,8 +297,9 @@
         </div>
 
         <!-- Project 5: Inventory Management System -->
-        <div class="project-card-wrapper" data-category="business" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="business" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-business" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-boxes-stacked"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">Business Software</span>
@@ -223,8 +318,9 @@
         </div>
 
         <!-- Project 6: Student Management System -->
-        <div class="project-card-wrapper" data-category="business" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="business" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-business" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-graduation-cap"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">Business Software</span>
@@ -244,8 +340,9 @@
         </div>
 
         <!-- Project 7: Business CRM -->
-        <div class="project-card-wrapper" data-category="business" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="business" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-business" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-list-check"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">Business Software</span>
@@ -264,8 +361,9 @@
         </div>
 
         <!-- Project 8: Mobile Business Application -->
-        <div class="project-card-wrapper" data-category="mobile" style="transition: var(--transition-smooth);">
+        <div class="project-card-wrapper" data-category="mobile" style="">
           <div class="glass-card project-card">
+        <div class="project-visual v-mobile" aria-hidden="true"><span class="pv-icon"><i class="fa-solid fa-mobile-screen-button"></i></span><span class="pv-lines"><i></i><i></i><i></i></span></div>
             <div class="project-info">
               <div class="project-tag-wrap">
                 <span class="project-label">Mobile App</span>
@@ -287,7 +385,19 @@
     </div>
   </section>
 
-  <!-- Case Study Details Modal -->
+    <section class="cta-band">
+    <div class="marquee" data-dir="1" data-speed="0.35" aria-hidden="true"><div class="marquee-track"><span>Build.</span><span>Design.</span><span>Grow.</span><span>Build.</span><span>Design.</span><span>Grow.</span></div></div>
+    <div class="container">
+      <h2>Want a system like these for your business?</h2>
+      <p>Tell us how your team works today and we will shape a solution around it.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-primary trigger-quote-modal">Start Your Project</button>
+        <a href="https://wa.me/919952242624?text=Hello%20SYNC,%20I%20would%20like%20to%20discuss%20a%20project." class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Chat with ZEYO</a>
+      </div>
+    </div>
+  </section>
+
+<!-- Case Study Details Modal -->
   <div class="modal-overlay" id="caseStudyModal">
     <div class="modal-card">
       <div class="modal-close">&times;</div>
@@ -383,7 +493,7 @@
   </div>
 
   <!-- Footer -->
-  <footer>
+  <footer class="force-dark">
     <div class="container footer-grid">
       <div class="footer-brand">
         <h3>ZEYO<span>.</span></h3>
@@ -432,6 +542,8 @@
       </div>
     </div>
 
+    <div class="footer-mark" aria-hidden="true">ZEYO.</div>
+
     <div class="container footer-bottom">
       <p>&copy; 2026 ZEYO. All Rights Reserved.</p>
       <div class="footer-bottom-links">
@@ -442,6 +554,9 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="motion.js"></script>
+  <script src="street-tracks.js"></script>
+  <script src="street.js"></script>
 </body>
 
 </html>

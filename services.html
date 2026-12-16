@@ -8,6 +8,11 @@
   <meta name="description"
     content="Explore ZEYO's agency services including professional websites, custom web applications, mobile apps, UI/UX prototyping, payment gateway setups, and maintenance.">
 
+    <meta name="theme-color" content="#060913">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;600;700;800&family=JetBrains+Mono:wght@400&family=Manrope:wght@400;500;600;700;800&display=swap">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/png" href="Logo.png">
   <link rel="shortcut icon" type="image/png" href="Logo.png">
@@ -42,7 +47,7 @@
       </div>
 
       <div class="preloader-text-group">
-        <h2 class="preloader-title">ZEYO<span>.</span></h2>
+        <h2 class="preloader-title">ZEYO<span class="accent">.</span></h2>
         <p class="preloader-tagline">INNOVATE &bull; CREATE &bull; SYNC</p>
         <div class="preloader-status-bar">
           <div class="preloader-status-fill"></div>
@@ -94,12 +99,11 @@
   </header>
 
   <!-- Inner Page Banner -->
-  <section class="p-80"
-    style="padding-top: 140px; border-bottom: 1px solid var(--border-color); background: rgba(12, 16, 29, 0.2);">
-    <div class="container" style="text-align: center;">
+  <section class="page-hero">
+    <div class="container">
       <span class="section-badge">Capabilities</span>
-      <h1 style="font-size: 3rem; margin-bottom: 16px;">Everything You Need to Build Your Digital Presence</h1>
-      <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto;">We develop robust backend engines,
+      <h1>Everything You Need to Build Your Digital Presence</h1>
+      <p>We develop robust backend engines,
         responsive web experiences, and customer-focused mobile layouts to solve actual business problems.</p>
     </div>
   </section>
@@ -229,7 +233,19 @@
     </div>
   </section>
 
-  <!-- Quote Request Modal Popup -->
+    <section class="cta-band">
+    <div class="marquee" data-dir="1" data-speed="0.35" aria-hidden="true"><div class="marquee-track"><span>Build.</span><span>Design.</span><span>Grow.</span><span>Build.</span><span>Design.</span><span>Grow.</span></div></div>
+    <div class="container">
+      <h2>Tell us what you need built.</h2>
+      <p>Share your requirement and we will suggest the right approach with a clear quote.</p>
+      <div class="hero-ctas">
+        <button class="btn btn-primary trigger-quote-modal">Start Your Project</button>
+        <a href="https://wa.me/919952242624?text=Hello%20SYNC,%20I%20would%20like%20to%20discuss%20a%20project." class="btn btn-secondary" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> Chat with ZEYO</a>
+      </div>
+    </div>
+  </section>
+
+<!-- Quote Request Modal Popup -->
   <div class="modal-overlay" id="quoteModal">
     <div class="modal-card">
       <div class="modal-close" id="closeQuoteModal">&times;</div>
@@ -285,7 +301,7 @@
   </div>
 
   <!-- Footer -->
-  <footer>
+  <footer class="force-dark">
     <div class="container footer-grid">
       <div class="footer-brand">
         <h3>ZEYO<span>.</span></h3>
@@ -334,6 +350,8 @@
       </div>
     </div>
 
+    <div class="footer-mark" aria-hidden="true">ZEYO.</div>
+
     <div class="container footer-bottom">
       <p>&copy; 2026 ZEYO. All Rights Reserved.</p>
       <div class="footer-bottom-links">
@@ -344,6 +362,7 @@
   </footer>
 
   <script src="script.js"></script>
+  <script src="motion.js"></script>
 </body>
 
 </html>
